@@ -28,10 +28,6 @@ footer-links:
   rss: rss
 
 menu_semestres:
-  -nome: "2027.1"
-    disciplinas: 
-    - nome: ""
-      url: ""
   - nome: "2026.2"
     disciplinas:
       - nome: "Lab. de Empreendimentos Inovadores"
