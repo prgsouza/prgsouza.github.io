@@ -28,16 +28,20 @@ footer-links:
   rss: rss
 
 menu_semestres:
+  -nome: "2027.1"
+    disciplinas: 
+    - nome: ""
+      url: "#"
   - nome: "2026.2"
     disciplinas:
       - nome: "Lab. de Empreendimentos Inovadores"
-        url: "/lei/"
+        url: "/lei20262/"
   - nome: "2026.1"
     disciplinas:
-      - nome: "Engenharia de Software"
-        url: "/es/"
-      - nome: "Redes"
-        url: "/redes/"
+      - nome: "Engenharia de Software e Gestão de Times Ágeis"
+        url: "/es20261/"
+      - nome: "Redes de Computadores"
+        url: "/redes20261/"
 # Enter your Disqus shortname (not your username) to enable commenting on posts
 # You can find your shortname on the Settings page of your Disqus account
 disqus: 
