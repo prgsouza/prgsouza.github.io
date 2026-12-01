@@ -15,11 +15,14 @@ Este site foi criado para centralizar e facilitar o acesso aos materiais, cronog
 
 ## Disciplinas Lecionadas
 
-### Semestre Atual (2026.2)
-* [Laboratório de Empreendimentos Inovadores](/lei/)
+### Semestre Atual (2027.1)
+* 
 
-### Semestres Anteriores (2026.1)
-* [Engenharia de Software](/es/)
+### Semestres Anteriores 
+(2026.2)
+* [Laboratório de Empreendimentos Inovadores](/lei/)
+(2026.1)
+* [Engenharia de Software e Gestão de Times Ágeis](/es/)
 * [Redes de Computadores](/redes/)
 
 
